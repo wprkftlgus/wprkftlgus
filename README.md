@@ -7,7 +7,43 @@
 ### <div align="center">🎓 Graduated from University of Ulsan, Naval Architecture & Ocean Engineering</div>
 ### <div align="center">🚀 8+ Deployed Projects including SaaS, CRUD, Amazon Clone, Netflix Clone, Apple Clone, Recipe Search, Interactive Calculator, Three.js Planetary System, Portfolio Homepage</div>
 ### <div align="center">🌱 Open to Full-Stack or Frontend or Backend Opportunities & Eager to Learn in a Collaborative Team Environment</div>
+
+<h2 align="center">🚀 Founder & Projects</h2>
+
+<div align="center">
+
+<a href="https://www.leadtaro.com/">
+  <img src="https://img.shields.io/badge/LeadTaro-B2B%20Lead%20Generation-6366F1?style=for-the-badge&logo=rocket&logoColor=white" />
+</a>
+
+### LeadTaro — Founder & Full-Stack Developer
+
+Building and operating a B2B Lead Generation SaaS platform that helps businesses discover and manage potential customers worldwide.
+
+- 🌍 Business discovery across industries and countries
+- 📊 Large-scale business data collection and processing
+- 📧 Lead management and cold email automation
+- 📁 CSV and Excel lead exports
+- ☁️ AWS infrastructure and cloud deployment
+- ⚙️ Full-stack development, backend architecture, and database management
+- 🚀 Independently built and launched a production SaaS business
+
+**Tech Stack**
+
+<img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white" />
+<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
+<img src="https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white" />
+<img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
+<img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white" />
+<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
+
+<a href="https://www.leadtaro.com/">🌐 Visit LeadTaro</a>
+
+</div>
+
 ---
+
+
 
 ### <div align="center">🚀 Skills</div><br>
 <p align="center">
